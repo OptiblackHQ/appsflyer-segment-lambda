@@ -1,0 +1,26 @@
+
+{
+    "name": "appsflyer-segment-lambda",
+    "version": "1.0.0",
+    "description": "AWS Lambda to process AppsFlyer events and forward them to Segment with DynamoDB and S3 integration.",
+    "main": "src/index.js",
+    "type": "module",
+    "scripts": {
+        "start": "node src/index.js",
+        "lint": "eslint .",
+        "test": "node test/test.js"
+    },
+    "dependencies": {
+        "@aws-sdk/client-s3": "^3.637.0",
+        "@aws-sdk/client-dynamodb": "^3.616.0",
+        "@segment/analytics-node": "^1.0.0",
+        "uuid": "^9.0.1"
+    },
+    "devDependencies": {
+        "eslint": "^8.57.0"
+    },
+    "engines": {
+        "node": ">=18.x"
+    },
+    "license": "MIT"
+}
